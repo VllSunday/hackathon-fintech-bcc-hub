@@ -12,10 +12,6 @@
 
 [Итоги](#итоги) · [Быстрый старт](#быстрый-старт) · [Как это работает](#как-это-работает) · [Результаты](#результаты) · [Польза для банка](#польза-для-банка) · [Что дальше](#что-дальше)
 
-[![Видео-демо Specula](https://img.youtube.com/vi/G3kuoDSiECM/hqdefault.jpg)](https://youtu.be/G3kuoDSiECM)
-
-<sup>Видео-демо — <a href="https://youtu.be/G3kuoDSiECM">youtu.be/G3kuoDSiECM</a></sup>
-
 </div>
 
 > **Зачем.** Противоречие между разделами ТЗ или незаданное правило обычно всплывают на тестировании, когда код уже написан. Specula читает документ в любом формате и отдаёт автору отчёт на русском: дефект → дословная цитата → пункт стандарта → правка → вопрос автору.
@@ -25,7 +21,7 @@
 | **Запуск** | `uvx --from git+https://github.com/VllSunday/hackathon-fintech-bcc-hub reqaudit требования.md отчёт.md` — ключ в [Быстром старте](#быстрый-старт) |
 | **Отчёт по документу организаторов** | [Markdown](docs/examples/organizers.report.md) · [HTML](docs/examples/organizers.report.html) · [вопросы автору](docs/examples/organizers.answers.md) — выданный `requirements.md`, агент v0.2.2. Текущая v0.2.3 меняет только вид отчёта: вывод и первые правки в начале, одна находка на расхождение типов между двумя таблицами, служебные пометки составителя — в замечаниях |
 | **Модель и версия** | `vertex:gemini-3.1-pro-preview`, Specula 0.2.2, коммит `422531c` — записаны в паспорте отчёта вместе с числом запросов и стоимостью |
-| **Видео · презентация** | [youtu.be/G3kuoDSiECM](https://youtu.be/G3kuoDSiECM) · [docs/presentation.html](docs/presentation.html) (открыть в браузере, ← → листать, N — текст для озвучки) |
+| **Презентация** | [docs/presentation.html](docs/presentation.html) (открыть в браузере, ← → листать, N — текст для озвучки) |
 | **Задание** | [BCC-HUB/ai-requirements-validator-task](https://github.com/BCC-HUB/ai-requirements-validator-task), хакатон [BCC-HUB × MNU FinTech](https://bcchubagents.mnu.kz/) |
 
 ## Итоги
